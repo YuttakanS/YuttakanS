@@ -23,7 +23,7 @@ struct Developer {
     const char* name      = "Yuttakan Ploykrajang";
     const char* role      = "Computer Engineering Student";
     const char* interests = "Computer Architecture, Systems Programming, Embedded Systems";
-    const char* editor    = "Neovim / CLI-First";
+    const char* editor    = "VS Code / CLI-First";
     const char* status    = "I'm a student (; I'm trying, please wait!";
 };
 ```
@@ -56,6 +56,5 @@ struct Developer {
 
 <div align="center">
 
-*"Low-level is where the fun is."* 🔧
 
 </div>
